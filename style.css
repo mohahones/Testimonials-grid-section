@@ -1,0 +1,174 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --white-color: white;
+    --white2-color: hsl(0, 0%, 81%);
+}
+
+body {
+    height: 210vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Barlow Semi Condensed';
+    background-color: var(--white2-color);
+}
+
+.container {
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+section {
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px hsl(224, 10%, 45%);
+}
+
+img {
+    width: 40px;
+    border-radius: 50%;
+    border: 2px solid hsla(0, 0%, 81%, 0.5);
+}
+
+.details {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+section h4 {
+    font-size: 15px;
+    align-self: center;
+    color: var(--white-color);
+    font-weight: 300;
+}
+
+.verified {
+    align-self: center;
+}
+
+section .details .verified p {
+    font-size: 13px;
+    color: var(--white2-color);
+    font-weight: 200;
+}
+
+section.daniel {
+    padding: 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: hsl(263, 55%, 52%);
+}
+
+section h2 {
+    font-size: 22px;
+    color: var(--white-color);
+    font-weight: 500;
+}
+
+section p {
+    font-size: 15px;
+    color: var(--white2-color);
+    line-height: 1.5;
+}
+
+section.jonathan {
+    padding: 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: hsl(217, 19%, 35%);
+}
+
+section.jeanette {
+    padding: 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: white;
+}
+
+section.jeanette h4,
+section.jeanette h2 {
+    color: black;
+}
+
+section.jeanette .details p,
+section.jeanette p {
+    color: hsl(219, 29%, 14%);
+}
+
+section.patrick {
+    padding: 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: hsl(219, 29%, 14%);
+}
+
+section.kira {
+    padding: 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: var(--white-color);
+}
+
+section.kira h4,
+section.kira h2 {
+    color: black;
+}
+
+section.kira .details p,
+section.kira p {
+    color: hsl(219, 29%, 14%);
+}
+
+/* media */
+@media (min-width:1200px) {
+    body {
+        height: 100vh;
+    }
+
+    .container {
+        width: 1200px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 300px);
+    }
+
+    section.daniel {
+        grid-column: 1/2 span;
+        padding: 4%;
+    }
+
+    section h2 {
+        font-size: 20px;
+    }
+
+    section p {
+        font-size: 15px;
+    }
+
+    section.jonathan {
+        grid-column: 3;
+    }
+
+    section.kira {
+        grid-column: 4;
+        grid-row: 1/2 span;
+    }
+
+    section.patrick {
+        grid-column: 2/ 2 span;
+        grid-row: 2;
+        padding: 4%;
+    }
+}
